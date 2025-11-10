@@ -100,7 +100,7 @@ The app integrates the trained Random Forest model (`rf_model.pkl`) and dynamica
 ## Deployment
 The Streamlit app is deployed on **Streamlit Cloud** for interactive use.
 
-**Live App:** [m8-airline-passenger-satisfaction-classification-projectgit-2x]
+**Live App:** [https://m8-airline-passenger-satisfaction-classification-projectgit-2x.streamlit.app/]
 
 ---
 
