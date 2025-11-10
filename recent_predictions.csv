@@ -1,0 +1,17 @@
+id,age,flight distance,inflight wifi service,departure/arrival time convenient,ease of online booking,gate location,food and drink,online boarding,seat comfort,inflight entertainment,on-board service,leg room service,baggage handling,checkin service,inflight service,cleanliness,departure delay in minutes,arrival delay in minutes,gender_male,customer type_loyal customer,type of travel_personal travel,class_eco,class_eco plus,prediction,confidence,Gender,Travel Type,Class,Seat Comfort,Cleanliness,Satisfaction,Confidence
+0.0,30.0,1500.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,0.0,0.0,1.0,1.0,0.0,1.0,0.0,0.0,0.96,,,,,,,
+0.0,44.0,467.0,4.0,3.0,3.0,3.0,4.0,3.0,3.0,3.0,3.0,4.0,4.0,3.0,3.0,4.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.54,,,,,,,
+0.0,34.0,467.0,4.0,3.0,3.0,3.0,4.0,3.0,4.0,4.0,3.0,4.0,4.0,3.0,4.0,4.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.72,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,Female,Personal Travel,Eco,3.0,2.0,Dissatisfied,82.0%
+,,,,,,,,,,,,,,,,,,,,,,,,,,Female,Business Travel,Business,2.0,2.0,Dissatisfied,97.0%
+,,,,,,,,,,,,,,,,,,,,,,,,,,Female,Business Travel,Business,4.0,4.0,Dissatisfied,89.0%
+,,,,,,,,,,,,,,,,,,,,,,,,,,Female,Business Travel,Business,5.0,5.0,Satisfied,77.0%
+,,,,,,,,,,,,,,,,,,,,,,,,,,Male,Business Travel,Business,5.0,5.0,Satisfied,75.0%
+,,,,,,,,,,,,,,,,,,,,,,,,,,Male,Personal Travel,Eco,3.0,3.0,Dissatisfied,100.0%
+,,,,,,,,,,,,,,,,,,,,,,,,,,Female,Business Travel,Business,4.0,4.0,Dissatisfied,71.0%
+,,,,,,,,,,,,,,,,,,,,,,,,,,Female,Business Travel,Business,4.0,4.0,Satisfied,58.0%
+,,,,,,,,,,,,,,,,,,,,,,,,,,Female,Personal Travel,Eco,2.0,4.0,Satisfied,67.0%
+,,,,,,,,,,,,,,,,,,,,,,,,,,Female,Personal Travel,Eco,2.0,2.0,Satisfied,71.0%
+,,,,,,,,,,,,,,,,,,,,,,,,,,Male,Business Travel,Business,3.0,3.0,Dissatisfied,99.0%
+,,,,,,,,,,,,,,,,,,,,,,,,,,Male,Business Travel,Business,4.0,4.0,Satisfied,55.0%
+,,,,,,,,,,,,,,,,,,,,,,,,,,Male,Personal Travel,Eco,3.0,3.0,Dissatisfied,100.0%
